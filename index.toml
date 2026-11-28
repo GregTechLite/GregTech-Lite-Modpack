@@ -3678,7 +3678,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "ab3172f320aa541e40386f9eaaa404d6c5edaaacc007731596f17233983feea9"
+hash = "3c063e1e20239db433b2ad6789a3f34fd686c5bb47269947a0b434db7a1fbed8"
 
 [[files]]
 file = "resources/ae2ctl/lang/en_US.lang"
