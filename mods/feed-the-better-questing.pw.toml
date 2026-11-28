@@ -1,0 +1,13 @@
+name = "Feed The Better Questing"
+filename = "ftbq-1.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "1aa656e888b6f85aed056d2826ba1b85c3f0664a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9342009
+project-id = 1766867

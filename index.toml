@@ -3390,6 +3390,11 @@ hash = "8f8f9598722d0a96bde84b887d3fd7f843ac88d4f79f55b2b4b386bf175b6a20"
 metafile = true
 
 [[files]]
+file = "mods/feed-the-better-questing.pw.toml"
+hash = "45b78f67061429d3388d1a7cdf530b718a6caacfe8f90a2a4d8e273af04ffdf4"
+metafile = true
+
+[[files]]
 file = "mods/forgelin-continuous.pw.toml"
 hash = "7f20adcb7c10f9966bea19a174df4196a9539155d764edb7e31edd8ed58e438e"
 metafile = true
@@ -3435,7 +3440,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtlitecore-1.0.0.jar"
-hash = "ccddaf4402d34f4008a0e9d551dd5f307a1b4c1ea7f074bf9d965244cd4fbef5"
+hash = "1688e42e83c63a0a4bf8bb6287913fcbad5f772d9ee0e98bb39d0549f76f8607"
 
 [[files]]
 file = "mods/had-enough-characters.pw.toml"
@@ -3444,7 +3449,7 @@ metafile = true
 
 [[files]]
 file = "mods/had-enough-items.pw.toml"
-hash = "bc300f399e5ab40cc384f6c1247421cd01fd6aff35adebb05e86cb062a6808fb"
+hash = "7cb48ad01a08022f156398575f39a40a66c92e0bac247f34f33d4dd466218621"
 metafile = true
 
 [[files]]
@@ -3479,7 +3484,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-characters.pw.toml"
-hash = "5a9a8278de81281cb61f1b8f4e5bc93fb5196d756f49cfbaabf424d0569b0255"
+hash = "723dcbf4e5648cb01108bc5351386dd9dfe0e77b91840733de50cfab2baeae2f"
 metafile = true
 
 [[files]]
@@ -3673,7 +3678,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "ab3172f320aa541e40386f9eaaa404d6c5edaaacc007731596f17233983feea9"
+hash = "3c063e1e20239db433b2ad6789a3f34fd686c5bb47269947a0b434db7a1fbed8"
 
 [[files]]
 file = "resources/ae2ctl/lang/en_US.lang"
