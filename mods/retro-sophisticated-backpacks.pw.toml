@@ -1,13 +1,13 @@
 name = "Retro Sophisticated Backpacks"
-filename = "Retro-Sophisticated-Backpacks-1.1.0.jar"
+filename = "Retro-Sophisticated-Backpacks-1.1.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "da557f2297cc21fbacc5b95386fc69c7e3b2810b"
+hash = "f0c05a7d8d84a48503bf96ce0acb83a7a0b9763e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7432775
+file-id = 9661311
 project-id = 1197465
