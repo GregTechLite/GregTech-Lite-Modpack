@@ -1,0 +1,13 @@
+name = "GTLite-Dark-UI"
+filename = "GTLite-Dark-UI.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "56b53f1741126dbd0d979d4d15488e1f87879141"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10255156
+project-id = 1855707

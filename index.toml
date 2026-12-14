@@ -3678,7 +3678,12 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "3c063e1e20239db433b2ad6789a3f34fd686c5bb47269947a0b434db7a1fbed8"
+hash = "f95145a0ce6b3934f62914969be6fc6b2e9690f96583b76cd5556ef7814e8c9d"
+
+[[files]]
+file = "resourcepacks/gtlite-dark-ui.pw.toml"
+hash = "9f9f3412aa87e4b04ce1d7f64ed97619e59afe81a52f1d2e3a3b48edcdb51811"
+metafile = true
 
 [[files]]
 file = "resources/ae2ctl/lang/en_US.lang"
