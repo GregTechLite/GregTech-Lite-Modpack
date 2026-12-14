@@ -7,7 +7,7 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "一台§6HV§r级别的高压釜足以处理前期大部分配方，尤其是一些特殊的§9电池晶体§r与之后用于§d结晶坩埚§r的各类晶种。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
@@ -18,6 +18,19 @@
     }
   },
   "questID:3": 205046414,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 4,
+          "Damage:2": 323,
+          "id:8": "gregtech:meta_plate"
+        }
+      }
+    }
+  },
   "tasks:9": {
     "0:10": {
       "index:3": 0,
