@@ -27,5 +27,59 @@
     }
   },
   "questID:3": 320549997,
-  "tasks:9": {}
+  "tasks:9": {
+    "0:10": {
+      "entryLogic:8": "OR",
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "id:8": "appliedenergistics2:wireless_terminal",
+          "tag:10": {}
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "appliedenergistics2:wireless_crafting_terminal",
+          "tag:10": {}
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "appliedenergistics2:wireless_pattern_terminal",
+          "tag:10": {}
+        },
+        "3:10": {
+          "Count:3": 1,
+          "id:8": "appliedenergistics2:wireless_fluid_terminal",
+          "tag:10": {}
+        },
+        "4:10": {
+          "Count:3": 1,
+          "id:8": "appliedenergistics2:wireless_interface_terminal",
+          "tag:10": {}
+        },
+        "5:10": {
+          "Count:3": 1,
+          "id:8": "ae2fc:wireless_fluid_pattern_terminal",
+          "tag:10": {}
+        },
+        "6:10": {
+          "Count:3": 1,
+          "id:8": "ae2wut:wireless_universal_terminal",
+          "tag:10": {
+            "internalCurrentPower:6": 0.0,
+            "internalMaxPower:6": 1600000.0,
+            "modes:11": [
+              1,
+              2,
+              3,
+              10,
+              4
+            ]
+          }
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
 }
