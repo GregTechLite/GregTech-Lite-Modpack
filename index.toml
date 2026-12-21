@@ -3440,7 +3440,7 @@ metafile = true
 
 [[files]]
 file = "mods/gtlitecore-1.0.0.jar"
-hash = "36460437b6e10bd6708c010e69a707dd3f43f125e9d39d257d9e846b0df6b9f8"
+hash = "40617b2b66fbcd186fba6689f2073162e740f4f9e321df035cf09345da1f5de7"
 
 [[files]]
 file = "mods/had-enough-characters.pw.toml"
