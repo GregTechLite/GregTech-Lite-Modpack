@@ -5,7 +5,7 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "下一等级的电路，需要§l3§r个§7LV§r级的§b电子电路§r才能合成，但可以一次制作§l2§r个。使用第一批制造的§bMV§r级的§9优质电子电路§r来制作§6电路组装机§r是一个好主意，这可以让目前的电路都获得增产配方。",
       "frame:8": "DIAMOND_ON_CROSS",
       "icon:10": {
         "Count:3": 1,
@@ -40,6 +40,28 @@
           }
         }
       }
+    },
+    "1:10": {
+      "choices:9": {
+        "0:10": {
+          "Count:3": 16,
+          "Damage:2": 521,
+          "id:8": "gregtech:meta_item_1"
+        },
+        "1:10": {
+          "Count:3": 16,
+          "Damage:2": 78,
+          "id:8": "gregtech:meta_item_1",
+          "tag:10": {
+            "Fluid:10": {
+              "Amount:3": 1000,
+              "FluidName:8": "soldering_alloy"
+            }
+          }
+        }
+      },
+      "index:3": 1,
+      "rewardID:8": "bq_standard:choice"
     }
   },
   "tasks:9": {

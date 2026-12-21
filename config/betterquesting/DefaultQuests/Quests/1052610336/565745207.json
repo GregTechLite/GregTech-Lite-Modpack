@@ -18,7 +18,8 @@
         "Damage:2": 39,
         "id:8": "gregtech:meta_dust"
       },
-      "name:8": "§7获得镓"
+      "name:8": "§7获得镓",
+      "questlogic:8": "OR"
     }
   },
   "questID:3": 565745207,

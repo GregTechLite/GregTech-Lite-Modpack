@@ -9,7 +9,7 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description",
+      "desc:8": "大幅度增加电路产量。\n\n与一般的机器不同，§6电路组装机§r需要比其高一阶段的电路，例如目前的§7LV§r级的需要§bMV§r级的电路，因为其往往拥有当前阶段电路的§e增产配方§r与下一阶段电路的配方。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
@@ -20,6 +20,19 @@
     }
   },
   "questID:3": 436003492,
+  "rewards:9": {
+    "0:10": {
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 187,
+          "id:8": "gregtech:meta_item_1"
+        }
+      }
+    }
+  },
   "tasks:9": {
     "0:10": {
       "index:3": 0,

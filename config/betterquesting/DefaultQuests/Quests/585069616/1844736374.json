@@ -31,12 +31,36 @@
   },
   "tasks:9": {
     "0:10": {
+      "entryLogic:8": "OR",
       "ignoreNBT:1": 1,
       "index:3": 0,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
           "id:8": "betterbuilderswands:wandstone"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "id:8": "betterbuilderswands:wandiron"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "id:8": "betterbuilderswands:wanddiamond"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 12,
+          "id:8": "betterbuilderswands:wandunbreakable"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 13,
+          "id:8": "betterbuilderswands:wandunbreakable"
+        },
+        "5:10": {
+          "Count:3": 1,
+          "Damage:2": 14,
+          "id:8": "betterbuilderswands:wandunbreakable"
         }
       },
       "taskID:8": "bq_standard:retrieval"

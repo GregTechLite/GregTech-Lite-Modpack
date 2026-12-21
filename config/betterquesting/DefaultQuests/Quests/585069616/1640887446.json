@@ -9,7 +9,8 @@
         "Count:3": 1,
         "id:8": "functionalstoragelegacy:oak_1"
       },
-      "name:8": "§a抽屉"
+      "name:8": "§a抽屉",
+      "tasklogic:8": "OR"
     }
   },
   "questID:3": 1640887446,
@@ -31,6 +32,7 @@
   },
   "tasks:9": {
     "0:10": {
+      "entryLogic:8": "OR",
       "ignoreNBT:1": 1,
       "index:3": 0,
       "requiredItems:9": {
@@ -38,21 +40,13 @@
           "Count:3": 1,
           "OreDict:8": "drawerSingle",
           "id:8": "functionalstoragelegacy:oak_1"
-        }
-      },
-      "taskID:8": "bq_standard:retrieval"
-    },
-    "1:10": {
-      "ignoreNBT:1": 1,
-      "index:3": 1,
-      "optional:1": 1,
-      "requiredItems:9": {
-        "0:10": {
+        },
+        "1:10": {
           "Count:3": 1,
           "OreDict:8": "drawerDouble",
           "id:8": "functionalstoragelegacy:oak_2"
         },
-        "1:10": {
+        "2:10": {
           "Count:3": 1,
           "OreDict:8": "drawerQuadruple",
           "id:8": "functionalstoragelegacy:oak_4"
@@ -60,9 +54,9 @@
       },
       "taskID:8": "bq_standard:retrieval"
     },
-    "2:10": {
+    "1:10": {
+      "entryLogic:8": "OR",
       "index:3": 2,
-      "optional:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,

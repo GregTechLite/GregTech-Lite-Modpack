@@ -9,6 +9,7 @@
         "Count:3": 1,
         "ForgeCaps:10": {
           "Parent:10": {
+            "AccentColor:3": -10342886,
             "BackpackInventory:10": {
               "Items:9": {}
             },
@@ -42,6 +43,7 @@
               0,
               0
             ],
+            "MainColor:3": -3382982,
             "MemoryItems:10": {
               "Items:9": {}
             },
@@ -75,14 +77,15 @@
               0
             ],
             "SortType:1": 0,
-            "UUIDLeast:4": -4723156227726910042,
-            "UUIDMost:4": -6928487771711192154,
+            "UUIDLeast:4": -8199402349875570331,
+            "UUIDMost:4": 7838243269808441793,
             "UpgradeSlots:10": {
               "Items:9": {}
             },
             "UpgradeSlotsSize:3": 1
           },
           "retro_sophisticated_backpacks:backpack_capability:10": {
+            "AccentColor:3": -10342886,
             "BackpackInventory:10": {
               "Items:9": {}
             },
@@ -116,6 +119,7 @@
               0,
               0
             ],
+            "MainColor:3": -3382982,
             "MemoryItems:10": {
               "Items:9": {}
             },
@@ -149,8 +153,8 @@
               0
             ],
             "SortType:1": 0,
-            "UUIDLeast:4": -5332831269712582703,
-            "UUIDMost:4": -4303507937689907964,
+            "UUIDLeast:4": -6563636069815230125,
+            "UUIDMost:4": -5241193384196092358,
             "UpgradeSlots:10": {
               "Items:9": {}
             },
@@ -188,6 +192,7 @@
           "Count:3": 1,
           "ForgeCaps:10": {
             "Parent:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -221,6 +226,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -254,14 +260,15 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -6291268305346293824,
-              "UUIDMost:4": -2005672441339031612,
+              "UUIDLeast:4": -7500095127721198100,
+              "UUIDMost:4": 4204647769923995244,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
               "UpgradeSlotsSize:3": 1
             },
             "retro_sophisticated_backpacks:backpack_capability:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -295,6 +302,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -328,8 +336,8 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -9019682027338273155,
-              "UUIDMost:4": 6269321016702618302,
+              "UUIDLeast:4": -7091837378750023712,
+              "UUIDMost:4": -522754559088833772,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
@@ -349,6 +357,7 @@
           "Count:3": 1,
           "ForgeCaps:10": {
             "Parent:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -409,6 +418,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -469,14 +479,15 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -8273040467383455399,
-              "UUIDMost:4": 2970124553774121181,
+              "UUIDLeast:4": -7774280423434443205,
+              "UUIDMost:4": 800606229561689734,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
               "UpgradeSlotsSize:3": 2
             },
             "retro_sophisticated_backpacks:backpack_capability:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -510,6 +521,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -543,8 +555,8 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -5815754366527613446,
-              "UUIDMost:4": -831082001370624359,
+              "UUIDLeast:4": -7902043149483685313,
+              "UUIDMost:4": -4876318430592218106,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
@@ -557,6 +569,7 @@
           "Count:3": 1,
           "ForgeCaps:10": {
             "Parent:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -644,6 +657,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -731,14 +745,15 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -6640828889529799189,
-              "UUIDMost:4": 7551299741243752569,
+              "UUIDLeast:4": -5036788592293500320,
+              "UUIDMost:4": -140205378696033099,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
               "UpgradeSlotsSize:3": 3
             },
             "retro_sophisticated_backpacks:backpack_capability:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -772,6 +787,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -805,8 +821,8 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -4728600032252102438,
-              "UUIDMost:4": -605524659453671838,
+              "UUIDLeast:4": -6649791028620400077,
+              "UUIDMost:4": 8441350659649195230,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
@@ -819,6 +835,7 @@
           "Count:3": 1,
           "ForgeCaps:10": {
             "Parent:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -933,6 +950,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -1047,14 +1065,15 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -8586687045925596004,
-              "UUIDMost:4": 4330394468645422641,
+              "UUIDLeast:4": -6550249380294272404,
+              "UUIDMost:4": 4404187400036699671,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
               "UpgradeSlotsSize:3": 5
             },
             "retro_sophisticated_backpacks:backpack_capability:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -1088,6 +1107,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -1121,8 +1141,8 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -7523038807188292441,
-              "UUIDMost:4": -5464691119922985228,
+              "UUIDLeast:4": -4929467244852582183,
+              "UUIDMost:4": 7551391807867536561,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
@@ -1135,6 +1155,7 @@
           "Count:3": 1,
           "ForgeCaps:10": {
             "Parent:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -1261,6 +1282,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -1387,14 +1409,15 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -8197831624025544293,
-              "UUIDMost:4": 2007230163149799589,
+              "UUIDLeast:4": -8977047741732093821,
+              "UUIDMost:4": 4348912764034236899,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
               "UpgradeSlotsSize:3": 7
             },
             "retro_sophisticated_backpacks:backpack_capability:10": {
+              "AccentColor:3": -10342886,
               "BackpackInventory:10": {
                 "Items:9": {}
               },
@@ -1428,6 +1451,7 @@
                 0,
                 0
               ],
+              "MainColor:3": -3382982,
               "MemoryItems:10": {
                 "Items:9": {}
               },
@@ -1461,8 +1485,8 @@
                 0
               ],
               "SortType:1": 0,
-              "UUIDLeast:4": -7760081618167474751,
-              "UUIDMost:4": 3696004326086756356,
+              "UUIDLeast:4": -8868579266545677241,
+              "UUIDMost:4": 269308540162295951,
               "UpgradeSlots:10": {
                 "Items:9": {}
               },
