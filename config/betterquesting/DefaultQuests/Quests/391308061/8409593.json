@@ -1,9 +1,11 @@
 {
   "preRequisiteTypes:7": [
+    2,
     2
   ],
   "preRequisites:11": [
-    1738168220
+    1738168220,
+    392393736
   ],
   "properties:10": {
     "betterquesting:10": {
@@ -14,7 +16,8 @@
         "Damage:2": 9,
         "id:8": "gregtech:mte"
       },
-      "name:8": "§a粉碎机 1.0"
+      "name:8": "§a粉碎机 1.0",
+      "questlogic:8": "OR"
     }
   },
   "questID:3": 8409593,

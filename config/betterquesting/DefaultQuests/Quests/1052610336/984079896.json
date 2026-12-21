@@ -11,7 +11,7 @@
   ],
   "properties:10": {
     "betterquesting:10": {
-      "desc:8": "No Description\n\n",
+      "desc:8": "通过一个简易的§2通风口§r覆盖板或者效率更高的§6集气室§r可以收集大量的空气，不同维度的空气拥有不同的成分。\n\n可以用§a离心机§r对其进行进一步分离，而再进一步的处理需要§6HV§r阶段。在解锁§7蒸馏塔§r与§b真空冷冻机§r后，可以从空气中分离出其中的全部成分。\n\n§3相对而言，因为通风口的效率问题，可能更适合作为少量供给空气的补充产出源。集气室虽然合成相对而言较为复杂，但效率可观，缺点则是耗电。",
       "frame:8": "HEXAGON90",
       "icon:10": {
         "Count:3": 1,
@@ -19,18 +19,27 @@
         "id:8": "gregtech:mte"
       },
       "name:8": "§7收集空气",
-      "questlogic:8": "OR"
+      "questlogic:8": "OR",
+      "tasklogic:8": "OR"
     }
   },
   "questID:3": 984079896,
-  "tasks:9": {
+  "rewards:9": {
     "0:10": {
       "index:3": 0,
-      "taskID:8": "bq_standard:checkbox"
-    },
-    "1:10": {
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 290,
+          "id:8": "gregtech:meta_item_1"
+        }
+      }
+    }
+  },
+  "tasks:9": {
+    "0:10": {
       "index:3": 1,
-      "optional:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -40,9 +49,8 @@
       },
       "taskID:8": "bq_standard:retrieval"
     },
-    "2:10": {
+    "1:10": {
       "index:3": 2,
-      "optional:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,

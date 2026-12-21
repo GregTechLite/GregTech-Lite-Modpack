@@ -38,6 +38,11 @@
       "rewards:9": {
         "0:10": {
           "Count:3": 1,
+          "Damage:2": 11031,
+          "id:8": "gregtech:mte"
+        },
+        "1:10": {
+          "Count:3": 1,
           "Damage:2": 11046,
           "id:8": "gregtech:mte"
         }

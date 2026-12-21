@@ -11,18 +11,15 @@
         "Damage:2": 2055,
         "id:8": "gtlitecore:mte"
       },
-      "name:8": "§6拓展器与桥接器"
+      "name:8": "§6拓展器与桥接器",
+      "tasklogic:8": "OR"
     }
   },
   "questID:3": 783320237,
   "tasks:9": {
     "0:10": {
-      "index:3": 0,
-      "taskID:8": "bq_standard:checkbox"
-    },
-    "1:10": {
+      "entryLogic:8": "OR",
       "index:3": 1,
-      "optional:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -42,9 +39,9 @@
       },
       "taskID:8": "bq_standard:retrieval"
     },
-    "2:10": {
+    "1:10": {
+      "entryLogic:8": "OR",
       "index:3": 2,
-      "optional:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,

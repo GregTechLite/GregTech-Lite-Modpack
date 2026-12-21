@@ -1,9 +1,11 @@
 {
   "preRequisiteTypes:7": [
+    2,
     2
   ],
   "preRequisites:11": [
-    1738168220
+    1738168220,
+    392393736
   ],
   "properties:10": {
     "betterquesting:10": {
@@ -14,7 +16,8 @@
         "Damage:2": 166,
         "id:8": "gtlitecore:mte"
       },
-      "name:8": "§4别拿它烤面包！"
+      "name:8": "§4别拿它烤面包！",
+      "questlogic:8": "OR"
     }
   },
   "questID:3": 1337503977,

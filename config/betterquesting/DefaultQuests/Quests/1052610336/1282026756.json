@@ -29,6 +29,7 @@
   },
   "tasks:9": {
     "0:10": {
+      "entryLogic:8": "OR",
       "index:3": 0,
       "requiredItems:9": {
         "0:10": {
